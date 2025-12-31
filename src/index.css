@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Noto Sans", sans-serif;
+  src: url('./fonts/NotoSans-Regular.ttf') format('ttf'),
+    url('./fonts/NotoSans-Medium.ttf') format('ttf'),
+    url('./fonts/NotoSans-Bold.ttf') format('ttf');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  /* Improves performance by preventing FOIT (Flash of Invisible Text) */
+}
+
+* {
+  font-family: "Noto Sans", sans-serif;
+}
